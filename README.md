@@ -4,7 +4,17 @@ Industrial engineer (Yıldız Technical University) working on data analysis, re
 
 I like turning messy spreadsheets and databases into numbers people can act on: cleaned data, dashboards, automated reports and models that answer a specific business question.
 
-**Selected projects**
+**Excel, SQL and reporting work**
+
+| Project | What it shows |
+|---|---|
+| [excel-sales-dashboard](https://github.com/Kubilayalici/excel-sales-dashboard) | formula-only Excel dashboard with a region filter: revenue, profit, margin, categories |
+| [excel-inventory-abc-analysis](https://github.com/Kubilayalici/excel-inventory-abc-analysis) | ABC classification, Pareto chart, stock value and reorder alerts in Excel |
+| [excel-data-cleaning](https://github.com/Kubilayalici/excel-data-cleaning) | cleaning a messy sales export: duplicates, mixed formats, missing values |
+| [python-csv-report-automation](https://github.com/Kubilayalici/python-csv-report-automation) | merge monthly CSV files, log bad rows, build the monthly summary in one command |
+| [sql-sales-cancellation-analysis](https://github.com/Kubilayalici/sql-sales-cancellation-analysis) | JOINs, window functions and cancellation rates on an order database |
+
+**Machine learning and apps**
 
 | Project | What it shows |
 |---|---|
