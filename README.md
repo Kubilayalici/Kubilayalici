@@ -1,6 +1,6 @@
 ### Hi, I'm Kubilay
 
-Industrial engineer (Yıldız Technical University) working on data analysis, reporting automation and machine learning with Python, SQL and Excel. I've also built web backends with Django and worked with SAP ABAP.
+Industrial engineer (Yıldız Technical University) working on data analysis, reporting automation and machine learning with Python, SQL and Excel. I've also built a working Django prototype at a software company.
 
 I like turning messy spreadsheets and databases into numbers people can act on: cleaned data, dashboards, automated reports and models that answer a specific business question.
 
@@ -25,7 +25,7 @@ I like turning messy spreadsheets and databases into numbers people can act on: 
 | [Feature-Engineering](https://github.com/Kubilayalici/Feature-Engineering) | reusable preprocessing helpers, with an honest check of whether new features help |
 | [sentimentanalysisapp](https://github.com/Kubilayalici/sentimentanalysisapp) | Turkish sentiment classifier served with FastAPI |
 
-**Tools:** Python (pandas, scikit-learn, CatBoost, FastAPI, Streamlit), SQL, Excel (formulas, pivot tables, dashboards), Power BI, Git
+**Tools:** Python (pandas, scikit-learn, CatBoost, FastAPI, Streamlit), SQL, Excel (formulas, pivot tables, dashboards), Power BI (basics), Git
 
 **Certificates:** Miuul (Machine Learning, Feature Engineering, CRM Analytics, MS SQL), Coursera (Supervised Machine Learning, Statistics for Data Science with Python)
 
