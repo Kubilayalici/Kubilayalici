@@ -4,6 +4,8 @@ Industrial engineer (Yıldız Technical University) working on data analysis, re
 
 I like turning messy spreadsheets and databases into numbers people can act on: cleaned data, dashboards, automated reports and models that answer a specific business question.
 
+**Education:** B.Sc. Industrial Engineering, Yıldız Technical University · M.Sc. Data Science and Big Data (thesis), Yıldız Technical University: all coursework completed, continuing with the thesis stage from Spring 2027.
+
 **Excel, SQL and reporting work**
 
 | Project | What it shows |
